@@ -95,7 +95,7 @@ arrays
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js">arrays.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L274">lineno 274</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L266">lineno 266</a>
 </li>
 </ul></dd>
 </dl>
@@ -295,7 +295,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js">arrays.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L334">lineno 334</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L326">lineno 326</a>
 </li>
 </ul></dd>
 </dl>
@@ -526,7 +526,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js">arrays.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L482">lineno 482</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L474">lineno 474</a>
 </li>
 </ul></dd>
 </dl>
@@ -751,7 +751,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js">arrays.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L302">lineno 302</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L294">lineno 294</a>
 </li>
 </ul></dd>
 </dl>
@@ -804,7 +804,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js">arrays.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L404">lineno 404</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L396">lineno 396</a>
 </li>
 </ul></dd>
 </dl>
@@ -860,7 +860,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js">arrays.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L288">lineno 288</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L280">lineno 280</a>
 </li>
 </ul></dd>
 </dl>
@@ -906,7 +906,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js">arrays.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L457">lineno 457</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L449">lineno 449</a>
 </li>
 </ul></dd>
 </dl>
@@ -956,7 +956,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js">arrays.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L422">lineno 422</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L414">lineno 414</a>
 </li>
 </ul></dd>
 </dl>
@@ -1023,7 +1023,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js">arrays.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L318">lineno 318</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L310">lineno 310</a>
 </li>
 </ul></dd>
 </dl>

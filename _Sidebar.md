@@ -2,7 +2,6 @@
 
 #### API
 
-- [[global|global.API]]
 - [[module-arrays|module-arrays.API]]
 - [[module-functional_utils|module-functional_utils.API]]
 - [[module-index|module-index.API]]

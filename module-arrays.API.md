@@ -6,8 +6,6 @@
   - [
 arrays
 ](#arrays)
-      - [<private, inner> combine](#private-inner-combine)
-    - [Members](#members)
       - [<static> add(a1, a2) → {Array.<Array.<Number>>}](#static-adda1-a2-→-arrayarraynumber)
     - [Methods](#methods)
       - [<static> copy(arrays) → {Array.<Array.<Number>>}](#static-copyarrays-→-arrayarraynumber)
@@ -27,7 +25,6 @@ arrays
       - [<static> solve(A, b) → {Array.<Array.<Number>>}](#static-solvea-b-→-arrayarraynumber)
       - [<static> subtract(a1, a2) → {Array.<Array.<Number>>}](#static-subtracta1-a2-→-arrayarraynumber)
       - [<static> transpose(arrays) → {Array.<Array.<Number>>}](#static-transposearrays-→-arrayarraynumber)
-      - [<private, inner> combine(a1, a2, f) → {Array.<Array.<Number>>}](#private-inner-combinea1-a2-f-→-arrayarraynumber)
       - [<private, inner> solve(lup, b) → {Array.<Array.<Number>>}](#private-inner-solvelup-b-→-arrayarraynumber)
     - [Type Definitions](#type-definitions)
       - [LUP](#lup)
@@ -57,27 +54,6 @@ arrays
 </ul></dd>
 </dl>
 </div>
-<h3 class="subsection-title">Members</h3>
-<dl>
-<dt>
-<h4 class="name" id="combine"><span class="type-signature">&lt;private, inner> </span>combine<span class="type-signature"></span></h4>
-</dt>
-<dd>
-<div class="description">
-<p>Internal reference to module.exports.</p>
-</div>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js">arrays.js</a>
-<span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L12">lineno 12</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-</dl>
 <h3 class="subsection-title">Methods</h3>
 <dl>
 <dt>
@@ -931,66 +907,6 @@ Type
 <a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js">arrays.js</a>
 <span>, </span>
 <a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L457">lineno 457</a>
-</li>
-</ul></dd>
-</dl>
-<h5>Returns:</h5>
-<dl>
-<dt>
-Type
-</dt>
-<dd>
-<span class="param-type">Array.&lt;Array.&lt;Number>></span>
-</dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="combine"><span class="type-signature">&lt;private, inner> </span>combine<span class="signature">(a1, a2, f)</span><span class="type-signature"> &rarr; {Array.&lt;Array.&lt;Number>>}</span></h4>
-</dt>
-<dd>
-<div class="description">
-<p>Create a new 2D array from a combination of two.</p>
-</div>
-<h5>Parameters:</h5>
-<table class="params">
-<thead>
-<tr>
-<th>Name</th>
-<th>Type</th>
-<th class="last">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td class="name"><code>a1</code></td>
-<td class="type">
-<span class="param-type">!Array.&lt;Array.&lt;Number>></span>
-</td>
-<td class="description last"></td>
-</tr>
-<tr>
-<td class="name"><code>a2</code></td>
-<td class="type">
-<span class="param-type">!Array.&lt;Array.&lt;Number>></span>
-</td>
-<td class="description last"></td>
-</tr>
-<tr>
-<td class="name"><code>f</code></td>
-<td class="type">
-<span class="param-type"><a href="global.html#Number-Number--Number">Number-Number--Number</a></span>
-</td>
-<td class="description last"></td>
-</tr>
-</tbody>
-</table>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js">arrays.js</a>
-<span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L248">lineno 248</a>
 </li>
 </ul></dd>
 </dl>

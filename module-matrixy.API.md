@@ -7,8 +7,6 @@
 matrixy
 ](#matrixy)
     - [Namespaces](#namespaces)
-    - [Members](#members)
-      - [<private, inner> t](#private-inner-t)
     - [Methods](#methods)
       - [<static> copy(matrix) → {module:matrixy.Matrix}](#static-copymatrix-→-modulematrixymatrix)
       - [<static> createBlankMatrix(size) → {module:matrixy.Matrix}](#static-createblankmatrixsize-→-modulematrixymatrix)
@@ -31,8 +29,6 @@ matrixy
       - [<static> solve(A, b) → {module:matrixy.Matrix}](#static-solvea-b-→-modulematrixymatrix)
       - [<static> times(matrix) → {module:matrixy.MatrixOperation}](#static-timesmatrix-→-modulematrixymatrixoperation)
       - [<static> transpose(matrix) → {module:matrixy.Matrix}](#static-transposematrix-→-modulematrixymatrix)
-      - [<private, inner> checkCanMultiply(a1, a2)](#private-inner-checkcanmultiplya1-a2)
-      - [<private, inner> checkSizesMatch(a1, a2)](#private-inner-checksizesmatcha1-a2)
     - [Type Definitions](#type-definitions)
       - [LUP](#lup)
       - [Matrix(op) → {Array.<Array.<Number>>|*}](#matrixop-→-arrayarraynumber|)
@@ -67,27 +63,6 @@ matrixy
 <dl>
 <dt><a href="namespaces.html#module:matrixy~setter"><a href="module-matrixy-setter.html">setter</a></a></dt>
 <dd></dd>
-</dl>
-<h3 class="subsection-title">Members</h3>
-<dl>
-<dt>
-<h4 class="name" id="t"><span class="type-signature">&lt;private, inner> </span>t<span class="type-signature"></span></h4>
-</dt>
-<dd>
-<div class="description">
-<p>Internal reference to module.exports.</p>
-</div>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js">matrixy.js</a>
-<span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L21">lineno 21</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
 </dl>
 <h3 class="subsection-title">Methods</h3>
 <dl>
@@ -1122,88 +1097,6 @@ Type
 <dd>
 <span class="param-type"><a href="module-matrixy.html#Matrix">module:matrixy.Matrix</a></span>
 </dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="checkCanMultiply"><span class="type-signature">&lt;private, inner> </span>checkCanMultiply<span class="signature">(a1, a2)</span><span class="type-signature"></span></h4>
-</dt>
-<dd>
-<h5>Parameters:</h5>
-<table class="params">
-<thead>
-<tr>
-<th>Name</th>
-<th>Type</th>
-<th class="last">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td class="name"><code>a1</code></td>
-<td class="type">
-<span class="param-type">Array.&lt;Array.&lt;Number>></span>
-</td>
-<td class="description last"></td>
-</tr>
-<tr>
-<td class="name"><code>a2</code></td>
-<td class="type">
-<span class="param-type">Array.&lt;Array.&lt;Number>></span>
-</td>
-<td class="description last"></td>
-</tr>
-</tbody>
-</table>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js">matrixy.js</a>
-<span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L263">lineno 263</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="checkSizesMatch"><span class="type-signature">&lt;private, inner> </span>checkSizesMatch<span class="signature">(a1, a2)</span><span class="type-signature"></span></h4>
-</dt>
-<dd>
-<h5>Parameters:</h5>
-<table class="params">
-<thead>
-<tr>
-<th>Name</th>
-<th>Type</th>
-<th class="last">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td class="name"><code>a1</code></td>
-<td class="type">
-<span class="param-type">Array.&lt;Array.&lt;Number>></span>
-</td>
-<td class="description last"></td>
-</tr>
-<tr>
-<td class="name"><code>a2</code></td>
-<td class="type">
-<span class="param-type">Array.&lt;Array.&lt;Number>></span>
-</td>
-<td class="description last"></td>
-</tr>
-</tbody>
-</table>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js">matrixy.js</a>
-<span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L249">lineno 249</a>
-</li>
-</ul></dd>
 </dl>
 </dd>
 </dl>

@@ -6,6 +6,7 @@
   - [
 index
 ](#index)
+    - [Example](#example)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -30,6 +31,8 @@ index
 </li>
 </ul></dd>
 </dl>
+<h3>Example</h3>
+<pre class="prettyprint"><code>{matrixy,  arrays} = require 'matrixy' # CoffeeScript</code></pre>
 </div>
 </article>
 </section>

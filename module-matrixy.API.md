@@ -984,6 +984,8 @@ Type
 <td class="name"><code>matrix</code></td>
 <td class="type">
 <span class="param-type"><a href="module-matrixy.html#Matrix">module:matrixy.Matrix</a></span>
+|
+<span class="param-type">Number</span>
 </td>
 <td class="description last"></td>
 </tr>

@@ -684,7 +684,7 @@ Type
 </dt>
 <dd>
 <div class="description">
-<p>Multiple two 2D arrays and return the result.</p>
+<p>Multiply two 2D arrays and return the result.</p>
 </div>
 <h5>Parameters:</h5>
 <table class="params">
@@ -700,6 +700,8 @@ Type
 <td class="name"><code>a1</code></td>
 <td class="type">
 <span class="param-type">Array.&lt;Array.&lt;Number>></span>
+|
+<span class="param-type">Number</span>
 </td>
 <td class="description last"></td>
 </tr>
@@ -707,6 +709,8 @@ Type
 <td class="name"><code>a2</code></td>
 <td class="type">
 <span class="param-type">Array.&lt;Array.&lt;Number>></span>
+|
+<span class="param-type">Number</span>
 </td>
 <td class="description last"></td>
 </tr>

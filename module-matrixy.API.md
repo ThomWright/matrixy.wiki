@@ -1,41 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
-
-- [Module: matrixy](#module-matrixy)
-  - [
-matrixy
-](#matrixy)
-    - [Namespaces](#namespaces)
-    - [Methods](#methods)
-      - [<static> copy(matrix) → {module:matrixy.Matrix}](#static-copymatrix-→-modulematrixymatrix)
-      - [<static> createBlankMatrix(size) → {module:matrixy.Matrix}](#static-createblankmatrixsize-→-modulematrixymatrix)
-      - [<static> createIdentityMatrix(size) → {module:matrixy.Matrix}](#static-createidentitymatrixsize-→-modulematrixymatrix)
-      - [<static> createImmutableMatrix(arrays) → {module:matrixy.Matrix}](#static-createimmutablematrixarrays-→-modulematrixymatrix)
-      - [<static> createMatrix(arrays) → {module:matrixy.Matrix}](#static-creatematrixarrays-→-modulematrixymatrix)
-      - [<static> decompose(matrix) → {LUP}](#static-decomposematrix-→-lup)
-      - [<static> get(row, col) → {Number}](#static-getrow-col-→-number)
-      - [<static> getDimensionsOf(matrix) → {Array.<Integer>}](#static-getdimensionsofmatrix-→-arrayinteger)
-      - [<static> innerArraysOf(matrix) → {Array.<Array.<Number>>}](#static-innerarraysofmatrix-→-arrayarraynumber)
-      - [<static> invert(matrix) → {module:matrixy.Matrix}](#static-invertmatrix-→-modulematrixymatrix)
-      - [<static> isLowerTriangular(matrix) → {Boolean}](#static-islowertriangularmatrix-→-boolean)
-      - [<static> isUpperTriangular(matrix) → {Boolean}](#static-isuppertriangularmatrix-→-boolean)
-      - [<static> minus(matrix) → {module:matrixy.MatrixOperation}](#static-minusmatrix-→-modulematrixymatrixoperation)
-      - [<static> numOfColsOf(matrix) → {Number}](#static-numofcolsofmatrix-→-number)
-      - [<static> numOfRowsOf(matrix) → {Number}](#static-numofrowsofmatrix-→-number)
-      - [<static> plus(matrix) → {module:matrixy.MatrixOperation}](#static-plusmatrix-→-modulematrixymatrixoperation)
-      - [<static> set(row, col) → {module:matrixy~setter}](#static-setrow-col-→-modulematrixy~setter)
-      - [<static> sizeOf(matrix) → {String}](#static-sizeofmatrix-→-string)
-      - [<static> solve(A, b) → {module:matrixy.Matrix}](#static-solvea-b-→-modulematrixymatrix)
-      - [<static> times(matrix) → {module:matrixy.MatrixOperation}](#static-timesmatrix-→-modulematrixymatrixoperation)
-      - [<static> transpose(matrix) → {module:matrixy.Matrix}](#static-transposematrix-→-modulematrixymatrix)
-    - [Type Definitions](#type-definitions)
-      - [LUP](#lup)
-      - [Matrix(op) → {Array.<Array.<Number>>|*}](#matrixop-→-arrayarraynumber|)
-      - [MatrixOperation(matrix) → {*}](#matrixoperationmatrix-→-)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 <!-- GENERATED WITH WICKED. Don't edit this file directly, instead run wicked again to regenerate API docs -->
 <div class="jsdoc-githubify">
 <h1 class="page-title">Module: matrixy</h1>
@@ -98,7 +60,7 @@ matrixy
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js">matrixy.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L111">lineno 111</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L115">lineno 115</a>
 </li>
 </ul></dd>
 </dl>
@@ -144,7 +106,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js">matrixy.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L102">lineno 102</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L106">lineno 106</a>
 </li>
 </ul></dd>
 </dl>
@@ -190,7 +152,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js">matrixy.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L92">lineno 92</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L96">lineno 96</a>
 </li>
 </ul></dd>
 </dl>
@@ -237,7 +199,7 @@ All <a href="module-matrixy.html#MatrixOperation"><code>module:matrixy.MatrixOpe
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js">matrixy.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L77">lineno 77</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L81">lineno 81</a>
 </li>
 </ul></dd>
 </dl>
@@ -283,7 +245,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js">matrixy.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L55">lineno 55</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L59">lineno 59</a>
 </li>
 </ul></dd>
 </dl>
@@ -329,7 +291,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js">matrixy.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L343">lineno 343</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L349">lineno 349</a>
 </li>
 </ul></dd>
 <dt class="tag-see">See:</dt>
@@ -388,7 +350,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js">matrixy.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L123">lineno 123</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L127">lineno 127</a>
 </li>
 </ul></dd>
 </dl>
@@ -431,7 +393,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js">matrixy.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L198">lineno 198</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L202">lineno 202</a>
 </li>
 </ul></dd>
 <dt class="tag-see">See:</dt>
@@ -486,7 +448,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js">matrixy.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L238">lineno 238</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L242">lineno 242</a>
 </li>
 </ul></dd>
 </dl>
@@ -532,7 +494,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js">matrixy.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L375">lineno 375</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L381">lineno 381</a>
 </li>
 </ul></dd>
 </dl>
@@ -578,7 +540,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js">matrixy.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L218">lineno 218</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L222">lineno 222</a>
 </li>
 </ul></dd>
 <dt class="tag-see">See:</dt>
@@ -627,7 +589,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js">matrixy.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L228">lineno 228</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L232">lineno 232</a>
 </li>
 </ul></dd>
 <dt class="tag-see">See:</dt>
@@ -679,7 +641,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js">matrixy.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L304">lineno 304</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L308">lineno 308</a>
 </li>
 </ul></dd>
 </dl>
@@ -728,7 +690,7 @@ c = a minus b # CoffeeScript</code></pre>
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js">matrixy.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L188">lineno 188</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L192">lineno 192</a>
 </li>
 </ul></dd>
 </dl>
@@ -774,7 +736,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js">matrixy.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L178">lineno 178</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L182">lineno 182</a>
 </li>
 </ul></dd>
 </dl>
@@ -820,7 +782,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js">matrixy.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L288">lineno 288</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L292">lineno 292</a>
 </li>
 </ul></dd>
 </dl>
@@ -876,7 +838,7 @@ c = a plus b # CoffeeScript</code></pre>
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js">matrixy.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L137">lineno 137</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L141">lineno 141</a>
 </li>
 </ul></dd>
 </dl>
@@ -919,7 +881,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js">matrixy.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L208">lineno 208</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L212">lineno 212</a>
 </li>
 </ul></dd>
 <dt class="tag-see">See:</dt>
@@ -978,7 +940,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js">matrixy.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L355">lineno 355</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L361">lineno 361</a>
 </li>
 </ul></dd>
 <dt class="tag-see">See:</dt>
@@ -1033,7 +995,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js">matrixy.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L320">lineno 320</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L324">lineno 324</a>
 </li>
 </ul></dd>
 </dl>
@@ -1082,7 +1044,7 @@ c = a times b # CoffeeScript</code></pre>
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js">matrixy.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L365">lineno 365</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L371">lineno 371</a>
 </li>
 </ul></dd>
 </dl>
@@ -1152,7 +1114,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js">matrixy.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L326">lineno 326</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L332">lineno 332</a>
 </li>
 </ul></dd>
 </dl>
@@ -1193,7 +1155,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js">matrixy.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L33">lineno 33</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L37">lineno 37</a>
 </li>
 </ul></dd>
 </dl>
@@ -1244,7 +1206,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js">matrixy.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L41">lineno 41</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L45">lineno 45</a>
 </li>
 </ul></dd>
 </dl>

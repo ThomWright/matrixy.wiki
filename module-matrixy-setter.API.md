@@ -1,19 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
-
-- [Namespace: setter](#namespace-setter)
-  - [
-matrixy~
-setter
-](#matrixy~
-setter)
-    - [Methods](#methods)
-      - [<static> plusEquals(value) → {module:matrixy.MatrixOperation}](#static-plusequalsvalue-→-modulematrixymatrixoperation)
-      - [<static> to(value) → {module:matrixy.MatrixOperation}](#static-tovalue-→-modulematrixymatrixoperation)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 <!-- GENERATED WITH WICKED. Don't edit this file directly, instead run wicked again to regenerate API docs -->
 <div class="jsdoc-githubify">
 <h1 class="page-title">Namespace: setter</h1>
@@ -32,7 +16,7 @@ setter
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js">matrixy.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L139">lineno 139</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L143">lineno 143</a>
 </li>
 </ul></dd>
 </dl>
@@ -71,7 +55,7 @@ setter
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js">matrixy.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L162">lineno 162</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L166">lineno 166</a>
 </li>
 </ul></dd>
 </dl>
@@ -117,7 +101,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js">matrixy.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L150">lineno 150</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L154">lineno 154</a>
 </li>
 </ul></dd>
 </dl>

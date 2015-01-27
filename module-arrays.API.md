@@ -1,36 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
-
-- [Module: arrays](#module-arrays)
-  - [
-arrays
-](#arrays)
-      - [<static> add(a1, a2) → {Array.<Array.<Number>>}](#static-adda1-a2-→-arrayarraynumber)
-    - [Methods](#methods)
-      - [<static> copy(arrays) → {Array.<Array.<Number>>}](#static-copyarrays-→-arrayarraynumber)
-      - [<static> createBlank(numOfRows, numOfCols) → {Array.<Array.<Number>>}](#static-createblanknumofrows-numofcols-→-arrayarraynumber)
-      - [<static> createIdentity(size) → {Array.<Array.<Number>>}](#static-createidentitysize-→-arrayarraynumber)
-      - [<static> decompose(arrays) → {LUP}](#static-decomposearrays-→-lup)
-      - [<static> getDimensions(arrays) → {Array.<Integer>}](#static-getdimensionsarrays-→-arrayinteger)
-      - [<static> getNumOfColumns(arrays) → {Integer}](#static-getnumofcolumnsarrays-→-integer)
-      - [<static> getNumOfRows(arrays) → {Integer}](#static-getnumofrowsarrays-→-integer)
-      - [<static> getSize(arrays) → {String}](#static-getsizearrays-→-string)
-      - [<static> invert(arrays) → {Array.<Array.<Number>>}](#static-invertarrays-→-arrayarraynumber)
-      - [<static> isEmpty(arrays) → {Boolean}](#static-isemptyarrays-→-boolean)
-      - [<static> isLowerTriangular(arrays) → {Boolean}](#static-islowertriangulararrays-→-boolean)
-      - [<static> isSquare(arrays) → {Boolean}](#static-issquarearrays-→-boolean)
-      - [<static> isUpperTriangular(arrays) → {Boolean}](#static-isuppertriangulararrays-→-boolean)
-      - [<static> multiply(a1, a2) → {Array.<Array.<Number>>}](#static-multiplya1-a2-→-arrayarraynumber)
-      - [<static> solve(A, b) → {Array.<Array.<Number>>}](#static-solvea-b-→-arrayarraynumber)
-      - [<static> subtract(a1, a2) → {Array.<Array.<Number>>}](#static-subtracta1-a2-→-arrayarraynumber)
-      - [<static> transpose(arrays) → {Array.<Array.<Number>>}](#static-transposearrays-→-arrayarraynumber)
-      - [<private, inner> solve(lup, b) → {Array.<Array.<Number>>}](#private-inner-solvelup-b-→-arrayarraynumber)
-    - [Type Definitions](#type-definitions)
-      - [LUP](#lup)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 <!-- GENERATED WITH WICKED. Don't edit this file directly, instead run wicked again to regenerate API docs -->
 <div class="jsdoc-githubify">
 <h1 class="page-title">Module: arrays</h1>
@@ -295,7 +262,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js">arrays.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L326">lineno 326</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L339">lineno 339</a>
 </li>
 </ul></dd>
 </dl>
@@ -526,7 +493,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js">arrays.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L474">lineno 474</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L487">lineno 487</a>
 </li>
 </ul></dd>
 </dl>
@@ -804,7 +771,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js">arrays.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L396">lineno 396</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L409">lineno 409</a>
 </li>
 </ul></dd>
 </dl>
@@ -906,7 +873,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js">arrays.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L449">lineno 449</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L462">lineno 462</a>
 </li>
 </ul></dd>
 </dl>
@@ -956,7 +923,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js">arrays.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L414">lineno 414</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L427">lineno 427</a>
 </li>
 </ul></dd>
 </dl>
@@ -1023,7 +990,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js">arrays.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L310">lineno 310</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L323">lineno 323</a>
 </li>
 </ul></dd>
 </dl>

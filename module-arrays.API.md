@@ -62,7 +62,7 @@ arrays
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js">arrays.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L266">lineno 266</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L267">lineno 267</a>
 </li>
 </ul></dd>
 </dl>
@@ -262,7 +262,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js">arrays.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L339">lineno 339</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L352">lineno 352</a>
 </li>
 </ul></dd>
 </dl>
@@ -280,6 +280,109 @@ Type
 </dt>
 <dd>
 <span class="param-type">LUP</span>
+</dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="determinant"><span class="type-signature">&lt;static> </span>determinant<span class="signature">(arrays)</span><span class="type-signature"> &rarr; {Number}</span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Return the determinant of the given 2D array.</p>
+</div>
+<h5>Parameters:</h5>
+<table class="params">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name"><code>arrays</code></td>
+<td class="type">
+<span class="param-type">Array.&lt;Array.&lt;Number>></span>
+</td>
+<td class="description last"><p>Square matrix</p></td>
+</tr>
+</tbody>
+</table>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js">arrays.js</a>
+<span>, </span>
+<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L553">lineno 553</a>
+</li>
+</ul></dd>
+</dl>
+<h5>Returns:</h5>
+<dl>
+<dt>
+Type
+</dt>
+<dd>
+<span class="param-type">Number</span>
+</dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="divide"><span class="type-signature">&lt;static> </span>divide<span class="signature">(a1, a2)</span><span class="type-signature"> &rarr; {Array.&lt;Array.&lt;Number>>}</span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Divide a1 by a2 and return the result.</p>
+</div>
+<h5>Parameters:</h5>
+<table class="params">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name"><code>a1</code></td>
+<td class="type">
+<span class="param-type">Array.&lt;Array.&lt;Number>></span>
+|
+<span class="param-type">Number</span>
+</td>
+<td class="description last"></td>
+</tr>
+<tr>
+<td class="name"><code>a2</code></td>
+<td class="type">
+<span class="param-type">Array.&lt;Array.&lt;Number>></span>
+|
+<span class="param-type">Number</span>
+</td>
+<td class="description last"></td>
+</tr>
+</tbody>
+</table>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js">arrays.js</a>
+<span>, </span>
+<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L331">lineno 331</a>
+</li>
+</ul></dd>
+</dl>
+<h5>Returns:</h5>
+<dl>
+<dt>
+Type
+</dt>
+<dd>
+<span class="param-type">Array.&lt;Array.&lt;Number>></span>
 </dd>
 </dl>
 </dd>
@@ -312,7 +415,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js">arrays.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L162">lineno 162</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L163">lineno 163</a>
 </li>
 </ul></dd>
 </dl>
@@ -358,7 +461,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js">arrays.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L134">lineno 134</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L135">lineno 135</a>
 </li>
 </ul></dd>
 </dl>
@@ -401,7 +504,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js">arrays.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L148">lineno 148</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L149">lineno 149</a>
 </li>
 </ul></dd>
 </dl>
@@ -447,7 +550,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js">arrays.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L173">lineno 173</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L174">lineno 174</a>
 </li>
 </ul></dd>
 </dl>
@@ -493,7 +596,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js">arrays.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L487">lineno 487</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L503">lineno 503</a>
 </li>
 </ul></dd>
 </dl>
@@ -551,6 +654,52 @@ Type
 </dl>
 </dd>
 <dt>
+<h4 class="name" id="isInvertible"><span class="type-signature">&lt;static> </span>isInvertible<span class="signature">(arrays)</span><span class="type-signature"> &rarr; {Boolean}</span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Is it possible to invert the given 2D array?</p>
+</div>
+<h5>Parameters:</h5>
+<table class="params">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name"><code>arrays</code></td>
+<td class="type">
+<span class="param-type">Array.&lt;Array.&lt;Number>></span>
+</td>
+<td class="description last"></td>
+</tr>
+</tbody>
+</table>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js">arrays.js</a>
+<span>, </span>
+<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L530">lineno 530</a>
+</li>
+</ul></dd>
+</dl>
+<h5>Returns:</h5>
+<dl>
+<dt>
+Type
+</dt>
+<dd>
+<span class="param-type">Boolean</span>
+</dd>
+</dl>
+</dd>
+<dt>
 <h4 class="name" id="isLowerTriangular"><span class="type-signature">&lt;static> </span>isLowerTriangular<span class="signature">(arrays)</span><span class="type-signature"> &rarr; {Boolean}</span></h4>
 </dt>
 <dd>
@@ -579,7 +728,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js">arrays.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L185">lineno 185</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L186">lineno 186</a>
 </li>
 </ul></dd>
 </dl>
@@ -622,7 +771,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js">arrays.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L120">lineno 120</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L121">lineno 121</a>
 </li>
 </ul></dd>
 </dl>
@@ -665,7 +814,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js">arrays.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L210">lineno 210</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L211">lineno 211</a>
 </li>
 </ul></dd>
 </dl>
@@ -722,7 +871,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js">arrays.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L294">lineno 294</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L295">lineno 295</a>
 </li>
 </ul></dd>
 </dl>
@@ -775,7 +924,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js">arrays.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L409">lineno 409</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L425">lineno 425</a>
 </li>
 </ul></dd>
 </dl>
@@ -831,7 +980,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js">arrays.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L280">lineno 280</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L281">lineno 281</a>
 </li>
 </ul></dd>
 </dl>
@@ -877,7 +1026,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js">arrays.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L462">lineno 462</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L478">lineno 478</a>
 </li>
 </ul></dd>
 </dl>
@@ -927,7 +1076,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js">arrays.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L427">lineno 427</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L443">lineno 443</a>
 </li>
 </ul></dd>
 </dl>
@@ -994,7 +1143,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js">arrays.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L323">lineno 323</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/arrays.js#L336">lineno 336</a>
 </li>
 </ul></dd>
 </dl>

@@ -16,7 +16,7 @@ setter
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js">matrixy.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L143">lineno 143</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L147">lineno 147</a>
 </li>
 </ul></dd>
 </dl>
@@ -55,7 +55,7 @@ setter
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js">matrixy.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L166">lineno 166</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L170">lineno 170</a>
 </li>
 </ul></dd>
 </dl>
@@ -101,7 +101,7 @@ Type
 <li>
 <a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js">matrixy.js</a>
 <span>, </span>
-<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L154">lineno 154</a>
+<a href="https://github.com/ThomWright/matrixy/blob/master/matrixy.js#L158">lineno 158</a>
 </li>
 </ul></dd>
 </dl>
